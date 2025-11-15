@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 340 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 340 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 10% 15%;
+
+    --primary: 345 75% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 340 35% 95%;
+    --secondary-foreground: 340 10% 15%;
+
+    --muted: 340 20% 96%;
+    --muted-foreground: 340 10% 50%;
+
+    --accent: 15 85% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 340 15% 90%;
+    --input: 340 15% 92%;
+    --ring: 345 75% 60%;
+
+    --radius: 1rem;
+    
+    /* Custom tokens for romantic theme */
+    --gradient-romantic: linear-gradient(135deg, hsl(345 75% 60%), hsl(15 85% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(340 35% 98%));
+    --shadow-soft: 0 4px 20px hsla(345 75% 60% / 0.08);
+    --shadow-card: 0 2px 12px hsla(340 10% 15% / 0.06);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 340 20% 8%;
+    --foreground: 340 10% 95%;
+
+    --card: 340 18% 12%;
+    --card-foreground: 340 10% 95%;
+
+    --popover: 340 18% 12%;
+    --popover-foreground: 340 10% 95%;
+
+    --primary: 345 75% 65%;
+    --primary-foreground: 340 20% 8%;
+
+    --secondary: 340 20% 18%;
+    --secondary-foreground: 340 10% 95%;
+
+    --muted: 340 20% 16%;
+    --muted-foreground: 340 10% 60%;
+
+    --accent: 15 85% 70%;
+    --accent-foreground: 340 20% 8%;
+
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 340 20% 20%;
+    --input: 340 20% 18%;
+    --ring: 345 75% 65%;
+    
+    --gradient-romantic: linear-gradient(135deg, hsl(345 75% 65%), hsl(15 85% 70%));
+    --gradient-subtle: linear-gradient(180deg, hsl(340 20% 8%), hsl(340 18% 12%));
+    --shadow-soft: 0 4px 20px hsla(345 75% 65% / 0.15);
+    --shadow-card: 0 2px 12px hsla(0 0% 0% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}

@@ -1,0 +1,1 @@
+postgresql://postgres.<your-project-ref>@aws-<region>.pooler.supabase.com:5432/postgres

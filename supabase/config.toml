@@ -1,0 +1,7 @@
+project_id = "your-project-ref"
+
+[functions.scrape-product]
+verify_jwt = false
+
+[functions.notify-whatsapp]
+verify_jwt = true
