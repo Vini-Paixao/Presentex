@@ -181,7 +181,7 @@ const Auth = () => {
           <div className="mx-auto mb-4 h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center">
             <Gift className="h-6 w-6 text-primary" />
           </div>
-          <CardTitle className="text-2xl">Lista de Presentes</CardTitle>
+          <CardTitle className="text-2xl font-bold uppercase">🎁 Presentex 🎁</CardTitle>
           <CardDescription>Entre ou crie sua conta para continuar</CardDescription>
         </CardHeader>
         <CardContent>

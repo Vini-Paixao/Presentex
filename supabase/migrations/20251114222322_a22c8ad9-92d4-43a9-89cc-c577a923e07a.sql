@@ -4,6 +4,7 @@ DROP POLICY IF EXISTS "Owners podem deletar listas" ON public.listas;
 DROP POLICY IF EXISTS "Usuários autenticados podem criar listas" ON public.listas;
 DROP POLICY IF EXISTS "Usuários podem criar suas próprias listas" ON public.listas;
 DROP POLICY IF EXISTS "Usuários podem ver listas compartilhadas com eles" ON public.listas;
+DROP POLICY IF EXISTS "Usuários autenticados podem ver listas" ON public.listas;
 
 -- Criar políticas simples e diretas
 -- SELECT: Usuários veem apenas listas onde são membros
@@ -17,6 +18,15 @@ USING (
     WHERE lista_membros.lista_id = listas.id
     AND lista_membros.user_id = auth.uid()
   )
+);
+
+-- SELECT: Usuários veem apenas listas onde são membros
+CREATE POLICY "Usuários autenticados podem ver listas"
+ON public.listas
+FOR SELECT
+TO authenticated
+USING (
+  true
 );
 
 -- INSERT: Usuários autenticados podem criar listas

@@ -1,8 +1,22 @@
 # Presentex
 
-> Gestão completa de listas de presentes/exigências para casais, famílias ou times — feito em React + Supabase com notificações via WhatsApp.
+🎁 **Presentex** é o hub onde casais, famílias e squads organizam todos os mimos de forma elegante, rápida e colaborativa. Pense nele como um “Notion dos presentes”: você cria listas temáticas, convida quem quiser, acompanha valores em tempo real e recebe ping de WhatsApp quando algo novo acontece.
 
-Este repositório contém todo o código que está rodando em produção. A aplicação está publicada e qualquer pessoa pode clonar, adaptar ou evoluir o projeto sob a licença MIT.
+Construí o app para usar no meu relacionamento (e já está vivo em produção!), mas a ideia é que qualquer pessoa possa hospedar a sua própria instância, adaptar o visual e até hackear novas integrações. Se quiser apenas utilizar, basta rodar localmente; se quiser evoluir, o código está todo aqui sob licença MIT.
+
+## 📸 Sneak peek
+
+| Login | Cadastro |
+| --- | --- |
+| ![Tela de Login](./docs/screenshots/login.png) | ![Cadastro](./docs/screenshots/cadastro.png) |
+
+| Home | Perfil |
+| --- | --- |
+| ![Home](./docs/screenshots/inicio.png) | ![Lista](./docs/screenshots/perfil.png) |
+
+| Produtos | Tela da lista |
+| --- | --- |
+| ![Home](./docs/screenshots/produto.png) | ![Lista](./docs/screenshots/lista.png) |
 
 ## ✨ Destaques
 
